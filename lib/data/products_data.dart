@@ -1,0 +1,111 @@
+import '../models/product.dart';
+import '../theme/app_theme.dart';
+
+/// Static catalog mirroring the products shown in the Home & Shop screens
+/// of the Figma design (Classic Half Frames, Amber Aviator, Titanium Edge,
+/// Rose Crystal, Sport Active V2, Golden Aviator, etc).
+final List<Product> catalog = [
+  Product(
+    id: 'p1',
+    name: 'Clear Horizon XL',
+    subtitle: 'Vision Pro',
+    price: 129.00,
+    category: ProductCategory.eyeglasses,
+    frameColor: AppColors.frameColors[0],
+  ),
+  Product(
+    id: 'p2',
+    name: 'Amber Aviator',
+    subtitle: 'Classic Series',
+    price: 145.00,
+    category: ProductCategory.sunglasses,
+    frameColor: AppColors.frameColors[1],
+    isSunglasses: true,
+  ),
+  Product(
+    id: 'p3',
+    name: 'Midnight Matte',
+    subtitle: 'Titanium',
+    price: 190.00,
+    category: ProductCategory.eyeglasses,
+    frameColor: AppColors.frameColors[0],
+  ),
+  Product(
+    id: 'p4',
+    name: 'Rose Round',
+    subtitle: 'Elegance',
+    price: 160.00,
+    category: ProductCategory.eyeglasses,
+    frameColor: AppColors.frameColors[2],
+  ),
+  Product(
+    id: 'p5',
+    name: 'Classic Half Frames',
+    subtitle: 'Everyday Style',
+    price: 129.00,
+    category: ProductCategory.eyeglasses,
+    frameColor: AppColors.frameColors[0],
+  ),
+  Product(
+    id: 'p6',
+    name: 'Amber Gradient',
+    subtitle: 'Bold Spotlight',
+    price: 145.00,
+    category: ProductCategory.sunglasses,
+    frameColor: AppColors.frameColors[1],
+    isSunglasses: true,
+  ),
+  Product(
+    id: 'p7',
+    name: 'Titanium Edge',
+    subtitle: 'Ultralight Metal',
+    price: 160.00,
+    category: ProductCategory.eyeglasses,
+    frameColor: AppColors.frameColors[3],
+  ),
+  Product(
+    id: 'p8',
+    name: 'Rose Crystal',
+    subtitle: 'Bold and Round',
+    price: 159.00,
+    category: ProductCategory.sunglasses,
+    frameColor: AppColors.frameColors[2],
+    isSunglasses: true,
+  ),
+  Product(
+    id: 'p9',
+    name: 'Sport Active V2',
+    subtitle: 'Polarized Mirror',
+    price: 95.00,
+    category: ProductCategory.sunglasses,
+    frameColor: AppColors.frameColors[4],
+    isSunglasses: true,
+  ),
+  Product(
+    id: 'p10',
+    name: 'Golden Aviator',
+    subtitle: 'Vintage Curves',
+    price: 210.00,
+    category: ProductCategory.sunglasses,
+    frameColor: AppColors.frameColors[5],
+    isSunglasses: true,
+  ),
+  Product(
+    id: 'p11',
+    name: 'Daily Comfort Lens',
+    subtitle: '30-Pack Contacts',
+    price: 39.00,
+    category: ProductCategory.contacts,
+    frameColor: AppColors.frameColors[3],
+  ),
+  Product(
+    id: 'p12',
+    name: 'HydraClear Monthly',
+    subtitle: '6-Pack Contacts',
+    price: 59.00,
+    category: ProductCategory.contacts,
+    frameColor: AppColors.frameColors[4],
+  ),
+];
+
+List<Product> get featuredProducts => catalog.take(4).toList();
